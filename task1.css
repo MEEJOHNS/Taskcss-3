@@ -1,0 +1,52 @@
+.bgc {
+  background-color: aqua;
+}
+body {
+  background-color: rgb(147, 151, 134);
+}
+.hdesign1 {
+  text-align: center;
+  text-shadow: 3px 3px 5px red;
+}
+.hdesign1:hover {
+  color: rgb(0, 255, 162);
+}
+.pdesign1 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.2rem;
+  color: rgb(255, 0, 0);
+}
+.menu1 {
+  border: 2px solid;
+  border-radius: 2rem;
+  text-align: center;
+  width: 200px;
+  padding: 10px;
+  background-color: rgb(20, 193, 220);
+  color: rgb(255, 0, 0);
+  margin: 0 30rem;
+  font-style: italic;
+}
+.form {
+  border: 2px solid;
+  border-radius: 3rem;
+  text-align: center;
+  width: 300px;
+  padding: 20px;
+  margin: 0 30rem;
+  background-color: rgb(176, 181, 174);
+}
+input,textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #999;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+}
